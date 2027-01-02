@@ -6,8 +6,7 @@ Front-end developer at John Deere (through Aquent) since 2021, moving into full-
 
 ## I went back to my old projects
 
-<a href="https://portfolio.aarshoza.me/projects/teaser"><img src="assets/teaserbox.webp" width="49%" alt="Teaserbox, with a large banner above rows of posters"></a>
-<a href="https://portfolio.aarshoza.me/projects/humkeep"><img src="assets/humkeep.webp" width="49%" alt="Humkeep's large player, with a record in front of its album cover"></a>
+<a href="https://portfolio.aarshoza.me/projects/teaser"><img src="assets/teaserbox.webp" width="49%" alt="Teaserbox, with a large banner above rows of posters"></a> <a href="https://portfolio.aarshoza.me/projects/humkeep"><img src="assets/humkeep.webp" width="49%" alt="Humkeep's large player, with a record in front of its album cover"></a>
 
 - **[COVID-19 Dashboard](https://covid-19-sandbox.aarshoza.me)** (2020, updated 2026): I built it while learning React, then its data sources stopped working. It now reads the WHO's weekly figures. [Source code](https://github.com/AarshOza/covid-19-dashboard)
 - **[RN News](https://rnnews.vercel.app)** (2020, rebuilt 2026): it began as a phone app and now also runs on the web.
