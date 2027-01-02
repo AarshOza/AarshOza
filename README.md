@@ -9,6 +9,9 @@ Front-end developer at John Deere (through Aquent) since 2021, moving into full-
 - **[COVID-19 Dashboard](https://covid-19-sandbox.aarshoza.me)** (2020, updated 2026): I built it while learning React, then its data sources stopped working. It now reads the WHO's weekly figures. [Source code](https://github.com/AarshOza/covid-19-dashboard)
 - **[RN News](https://rnnews.vercel.app)** (2020, rebuilt 2026): it began as a phone app and now also runs on the web.
 - **[Teaserbox](https://portfolio.aarshoza.me/projects/teaser)** (2021, rebuilt 2026): it began as a Netflix clone and now has its own name and look. Not online yet; the link shows screenshots.
+- **[Humkeep](https://portfolio.aarshoza.me/projects/humkeep)** (2021, rebuilt 2027): it began as a Spotify clone and is now a private Mac player for your own music files. No download yet; the link shows screenshots.
+
+<a href="https://portfolio.aarshoza.me/projects/humkeep"><img src="assets/humkeep.webp" width="100%" alt="Humkeep's large player, with a record in front of its album cover"></a>
 
 ## New projects I started
 
